@@ -1,0 +1,9 @@
+DROP INDEX idx_pet_search_criteria;
+DROP INDEX idx_pet_shelter_id;
+DROP INDEX idx_application_pet_status;
+DROP INDEX idx_application_adopter_id;
+DROP INDEX idx_appointment_adopter_date;
+DROP INDEX idx_appointment_shelter_date;
+DROP INDEX idx_employee_shelter_id;
+DROP INDEX idx_pet_care_pet_id;
+DROP INDEX idx_app_review_application_id;
